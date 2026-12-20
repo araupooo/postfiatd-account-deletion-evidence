@@ -1,0 +1,263 @@
+$ git clone <staged pack> && cd evidence/2026-12-21-account-deletion
+$ python3 harness/model.py
+HARNESS PASS: all 36 cases passed
+{
+  "cases": [
+    {
+      "actual": "tesSUCCESS",
+      "case": "preflight_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "temDST_IS_SRC",
+      "case": "destination_is_source",
+      "expected": "temDST_IS_SRC",
+      "pass": true
+    },
+    {
+      "actual": "amendment-blocked:featureDeletableAccounts",
+      "case": "amendment_blocked_deletable_accounts",
+      "expected": "amendment-blocked:featureDeletableAccounts",
+      "pass": true
+    },
+    {
+      "actual": "amendment-blocked:featureCredentials",
+      "case": "amendment_blocked_credentials",
+      "expected": "amendment-blocked:featureCredentials",
+      "pass": true
+    },
+    {
+      "actual": 2000000,
+      "case": "base_fee_is_one_owner_reserve_increment",
+      "expected": 2000000,
+      "pass": true
+    },
+    {
+      "actual": "tecNO_DST",
+      "case": "preclaim_missing_destination",
+      "expected": "tecNO_DST",
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecDST_TAG_NEEDED",
+        "tesSUCCESS"
+      ],
+      "case": "preclaim_dest_tag_needed",
+      "expected": [
+        "tecDST_TAG_NEEDED",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": "tecNO_PERMISSION",
+      "case": "preclaim_deposit_auth_blocked",
+      "expected": "tecNO_PERMISSION",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "preclaim_deposit_auth_preauthorized",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "preclaim_deposit_auth_postponed_with_credentials",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecTOO_SOON",
+      "case": "account_too_young_sequence",
+      "expected": "tecTOO_SOON",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "sequence_age_boundary_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecTOO_SOON",
+      "case": "nft_remint_guard_too_soon",
+      "expected": "tecTOO_SOON",
+      "pass": true
+    },
+    {
+      "actual": "tecHAS_OBLIGATIONS",
+      "case": "issued_nfts_outstanding_block",
+      "expected": "tecHAS_OBLIGATIONS",
+      "pass": true
+    },
+    {
+      "actual": "tecHAS_OBLIGATIONS",
+      "case": "owned_nft_page_blocks",
+      "expected": "tecHAS_OBLIGATIONS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "deletable_owned_ltCREDENTIAL",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "deletable_owned_ltDELEGATE",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "deletable_owned_ltDEPOSIT_PREAUTH",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "deletable_owned_ltDID",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "deletable_owned_ltNFTOKEN_OFFER",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "deletable_owned_ltOFFER",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "deletable_owned_ltORACLE",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "deletable_owned_ltSIGNER_LIST",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "deletable_owned_ltTICKET",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecHAS_OBLIGATIONS",
+      "case": "obligation_owned_ltRIPPLE_STATE",
+      "expected": "tecHAS_OBLIGATIONS",
+      "pass": true
+    },
+    {
+      "actual": "tecHAS_OBLIGATIONS",
+      "case": "obligation_owned_ltESCROW",
+      "expected": "tecHAS_OBLIGATIONS",
+      "pass": true
+    },
+    {
+      "actual": "tecHAS_OBLIGATIONS",
+      "case": "obligation_owned_ltPAYCHAN",
+      "expected": "tecHAS_OBLIGATIONS",
+      "pass": true
+    },
+    {
+      "actual": "tecHAS_OBLIGATIONS",
+      "case": "obligation_owned_ltCHECK",
+      "expected": "tecHAS_OBLIGATIONS",
+      "pass": true
+    },
+    {
+      "actual": "tecHAS_OBLIGATIONS",
+      "case": "obligation_owned_ltAMM",
+      "expected": "tecHAS_OBLIGATIONS",
+      "pass": true
+    },
+    {
+      "actual": "tefTOO_BIG",
+      "case": "too_many_deletable_entries",
+      "expected": "tefTOO_BIG",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "deletable_entries_at_cap_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS:delivered=48000000:cleaned=3",
+      "case": "delete_valid_with_cleanup",
+      "expected": "tesSUCCESS:delivered=48000000:cleaned=3",
+      "pass": true
+    },
+    {
+      "actual": 98000000,
+      "case": "delete_destination_credited",
+      "expected": 98000000,
+      "pass": true
+    },
+    {
+      "actual": true,
+      "case": "delete_source_erased",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "recreate_after_delete_sequence_restarts",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "10d165494d347ed8a51dcac8c70adf58c6ba470eea141d4c4b6772297685b3f4",
+      "case": "deletion_rules_canonical_sha256_full",
+      "expected": "10d165494d347ed8a51dcac8c70adf58c6ba470eea141d4c4b6772297685b3f4",
+      "pass": true
+    }
+  ],
+  "deletion_rules_canonical_sha256": "10d165494d347ed8a51dcac8c70adf58c6ba470eea141d4c4b6772297685b3f4",
+  "overall_pass": true,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}
+exit:0
+$ bash scripts/verify-upstream-pin.sh
++ git init /tmp/tmp.BEId8MeALk && cd /tmp/tmp.BEId8MeALk
++ git remote add origin https://github.com/postfiatorg/postfiatd.git
++ git fetch --depth 1 origin 0085a1ff885d6a446369cf73a4430f75af22be55
++ git checkout FETCH_HEAD
++ git rev-parse HEAD
+0085a1ff885d6a446369cf73a4430f75af22be55
+PIN VERIFIED: HEAD == 0085a1ff885d6a446369cf73a4430f75af22be55
++ grep -n temDST_IS_SRC src/xrpld/app/tx/detail/DeleteAccount.cpp
+59:        return temDST_IS_SRC;
++ grep -n tecHAS_OBLIGATIONS src/xrpld/app/tx/detail/DeleteAccount.cpp
+274:            return tecHAS_OBLIGATIONS;
+284:            return tecHAS_OBLIGATIONS;
+352:            return tecHAS_OBLIGATIONS;
+410:            return {tecHAS_OBLIGATIONS, SkipEntry::No};
+432:        return tecHAS_OBLIGATIONS;
++ grep -n tecTOO_SOON src/xrpld/app/tx/detail/DeleteAccount.cpp
+295:        return tecTOO_SOON;
+312:        return tecTOO_SOON;
+UPSTREAM PIN CHECK PASS
+exit:0
+$ sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+CLEAN CLONE PASS (local staged clone; CI repeats from public repo at exact commit)
+--- manifest regenerated after transcript to cover it; CI verifies final manifest from public clean clone ---
